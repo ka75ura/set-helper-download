@@ -1,9 +1,15 @@
 {
   "schema": 1,
   "latest": {
-    "version": "0.32.0",
-    "date": "2026-12-15",
-    "url": "https://github.com/ka75ura/set-helper-download/releases/latest"
+    "version": "0.36.0",
+    "date": "2026-12-22",
+    "url": "https://github.com/ka75ura/set-helper-download/releases/latest",
+    "notes": [
+      "第一個公開測試版",
+      "新手導覽：從便條牆、AI 建計畫、經費矩陣、提醒、產生表件到換外觀，一站一站帶你看，可以跳過、可以從燈泡再看",
+      "範例計畫庫：放假資料的示範計畫庫，可以隨便點、隨便改，不會影響自己的資料",
+      "長期業務便條（例如代課鐘點費）"
+    ]
   },
   "links": {
     "download": "https://github.com/ka75ura/set-helper-download/releases/latest",

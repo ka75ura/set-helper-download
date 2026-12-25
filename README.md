@@ -8,7 +8,7 @@
 
 **資料只存在你自己的電腦，不會上傳到任何伺服器。**
 
-👉 **[下載最新版（GitHub）](https://github.com/ka75ura/set-helper-download/releases/latest)**　｜　**[Google 雲端硬碟下載](https://drive.google.com/drive/folders/19dWOD6N31MCxD-sYUjnZ4jzgg-ER9up0?usp=sharing)**
+👉 **[下載最新版（GitHub）](https://github.com/ka75ura/set-helper-download/releases/latest)**　｜　**[Google 雲端硬碟下載](https://reurl.cc/9x5dOd)**
 
 > 第一次打開時 Windows 若跳出藍色的「Windows 已保護您的電腦」，按「**其他資訊**」→「**仍要執行**」（還沒買數位簽章，不是病毒）。
 
@@ -37,7 +37,7 @@
 兩種方式選一個：
 
 - **GitHub**：到 [Releases](https://github.com/ka75ura/set-helper-download/releases/latest) 往下捲到「Assets」，點檔名下載。新版會最先放在這裡。
-- **Google 雲端硬碟**：打開[這個資料夾](https://drive.google.com/drive/folders/19dWOD6N31MCxD-sYUjnZ4jzgg-ER9up0?usp=sharing)，在檔案上按右鍵 →「下載」。檔案比較大，雲端硬碟會說「無法掃描這個檔案是否有病毒」，按「**仍要下載**」。
+- **Google 雲端硬碟**：打開[這個資料夾](https://reurl.cc/9x5dOd)，在檔案上按右鍵 →「下載」。檔案比較大，雲端硬碟會說「無法掃描這個檔案是否有病毒」，按「**仍要下載**」。
 
 檔案：
 

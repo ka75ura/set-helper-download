@@ -6,7 +6,7 @@
 
 給學校承辦校內外計畫的老師用的 Windows 程式。
 
-**免費使用。資料只存在你自己的電腦，不會上傳到任何伺服器。**
+**資料只存在你自己的電腦，不會上傳到任何伺服器。**
 
 👉 **[下載最新版（GitHub）](https://github.com/ka75ura/set-helper-download/releases/latest)**　｜　**[Google 雲端硬碟下載](https://drive.google.com/drive/folders/19dWOD6N31MCxD-sYUjnZ4jzgg-ER9up0?usp=sharing)**
 
@@ -77,7 +77,7 @@
 
 ## 授權
 
-© 2026 ka75ura。保留所有權利。可以免費下載、在工作上使用；未經同意請勿修改或拆解程式。
+© 2026 ka75ura。保留所有權利。可以下載、在工作上使用；未經同意請勿修改或拆解程式。
 
 **請從這個官方下載頁（或上面的官方雲端硬碟資料夾）下載。歡迎分享下載頁的網址，但請勿自行轉傳安裝檔**（才能確保大家拿到的是沒被改過的最新版）。
 

@@ -49,3 +49,13 @@ snapshot,referrer,count,uniques
 2027-01-01,m.facebook.com,4,4
 2027-01-01,mobile.facebook.com,1,1
 2027-01-01,padlet.com,8,4
+2027-01-02,Google,20,14
+2027-01-02,Yahoo,2,1
+2027-01-02,facebook.com,218,194
+2027-01-02,github.com,59,17
+2027-01-02,l.facebook.com,338,238
+2027-01-02,l.meta.ai,1,1
+2027-01-02,l.threads.com,1,1
+2027-01-02,lm.facebook.com,124,104
+2027-01-02,m.facebook.com,4,4
+2027-01-02,padlet.com,8,4
